@@ -1,0 +1,57 @@
+{
+  "name": "dsh-token-lock",
+  "version": "0.2.1",
+  "description": "Keep a cash reserve for chat: when the account balance drops below the reserve, task sessions pause automatically while chat keeps working.",
+  "type": "module",
+  "license": "MIT",
+  "author": "nuscior <nuscior@users.noreply.github.com>",
+  "homepage": "https://github.com/nuscior/dsh-token-lock#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nuscior/dsh-token-lock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nuscior/dsh-token-lock/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "budget",
+    "balance"
+  ],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
