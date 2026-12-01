@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat balance reserve",
+    "description": "Keep a cash reserve for chat: once the account balance drops below the reserve, tasks pause automatically while chat keeps working. Tasks have no budget of their own."
+  }
+}
